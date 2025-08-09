@@ -1,0 +1,9 @@
+{
+  "name": "Kolossium",
+  "version_number": "1.0.3",
+  "website_url": "",
+  "description": "Adds a UI element in the menu to register for arena for 1v1 PVP",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2332"
+  ]
+}
